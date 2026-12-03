@@ -1,0 +1,48 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Cecep Mustafa",
+  "honorificSuffix": "Ph.D.",
+  "jobTitle": "Judicial Policy Analyst & Legal Researcher",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Pusat Strategi Kebijakan (Pustrajak), BSDK Mahkamah Agung Republik Indonesia"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Stirling"
+  },
+  "url": "{{ '/' | absolute_url }}",
+  "sameAs": [
+    "https://orcid.org/0000-0003-0037-497X",
+    "https://scholar.google.com/citations?user=XN1a3B8AAAAJ&hl=en",
+    "https://www.scopus.com/authid/detail.uri?authorId=57216788368",
+    "https://github.com/bsdkijc-dev",
+    "https://www.kaggle.com/judicialcollege",
+    "https://judicialknowledge.miraheze.org/wiki/Main_Page",
+    "https://bsdkijc-dev.github.io/bsdkijc-dev/"
+  ]
+}
+</script>
+{% if page.collection == 'publications' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ page.title | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": "Cecep Mustafa",
+    "sameAs": "https://orcid.org/0000-0003-0037-497X"
+  },
+  "datePublished": {{ page.year | jsonify }},
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": {{ page.venue | jsonify }}
+  }{% if page.external_url and page.external_url != "" %},
+  "url": {{ page.external_url | jsonify }}{% endif %}{% if page.doi and page.doi != "" %},
+  "identifier": "https://doi.org/{{ page.doi }}"{% endif %}
+}
+</script>
+{% endif %}

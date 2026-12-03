@@ -1,0 +1,95 @@
+- id: "PB-JUD-2026-001"
+  title: "From Court Statistics to Better Justice Policy"
+  subtitle: "Understanding Caseload, Case Clearance, and Pending Cases in Indonesia's Judiciary (2015–2025)"
+  publication_date: "2026-11-25"
+  status: "READY_FOR_RELEASE"
+  verification_status: "AUDITED_WITH_DISCREPANCIES_FLAGGED"
+  executive_summary: >-
+    Between 2015 and 2025, the Supreme Court of Indonesia (MA-RI) saw its total active caseload more than double
+    (+107.30%, from 18,402 to 38,148 cases), while year-end pending cases fell by 95.57% (from 3,950 to 175).
+    Yet headline deciding productivity rates above 99% can obscure metric divergence across court tiers,
+    administrative minutation lags, and minor arithmetic discrepancies in public releases.
+  policy_problem: >-
+    Aggregate headline clearance figures can mask bottlenecks in minutation turnaround, tier-level workload
+    disparities, and definition inconsistencies across annual court reporting cycles.
+  evidence_methodology: >-
+    Reproducible longitudinal analysis (2015–2025) compiled from Mahkamah Agung RI Annual Reports, Kepaniteraan
+    Annual Reports, LKjIP, and official releases, audited with explicit provenance tagging and discrepancy flags.
+  comparative_analysis: >-
+    Evaluates Supreme Court caseload dynamics alongside international judicial performance frameworks (CEPEJ-style
+    clearance rate and disposition time indicators) to distinguish deciding throughput from post-decision minutation.
+  policy_options:
+    - "Standardize caseload, clearance, and minutation definitions across all court tiers and annual reports."
+    - "Publish disaggregated tier-level and chamber-level turnaround indicators alongside headline clearance rates."
+    - "Integrate automated arithmetic reconciliation checks prior to public statistical releases."
+  recommendations: >-
+    Adopt machine-readable statistical tables with explicit reconciliation notes, separate deciding productivity
+    from minutation completion metrics, and embed open-data validation into annual reporting workflows.
+  sources: "Mahkamah Agung RI Annual Reports, Kepaniteraan Annual Reports, LKjIP (2015–2025)"
+  external_url: "https://bsdkijc-dev.github.io/judiciary-policy-briefs/briefs/PB-JUD-2026-001/"
+  repository_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs/tree/main/briefs/PB-JUD-2026-001-caseload"
+  dataset_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs/blob/main/data/PB-JUD-2026-001/judicial_caseload.csv"
+  keywords: ["Caseload", "Case Clearance", "Court Statistics", "Judicial Performance", "Indonesia"]
+
+- id: "PB-JUD-2026-002"
+  title: "Measuring Access to Justice and Legal Aid"
+  subtitle: "Evaluating Posbakum, Prodeo, and Court Fee Waivers Across Indonesia"
+  publication_date: "Planned (2026)"
+  status: "PLANNED"
+  verification_status: "NOT_STARTED"
+  executive_summary: >-
+    Planned policy brief examining how court-based legal aid (Posbakum) and fee-waiver (Prodeo) mechanisms
+    reach underserved litigants across Indonesian court jurisdictions (2020–2025 scope).
+  policy_problem: "How effectively do court-based legal aid and fee-waiver mechanisms reach underserved litigants?"
+  evidence_methodology: "Planned empirical review of Badilum, Badilag, and BPHN legal aid reporting."
+  comparative_analysis: "Comparative access-to-justice delivery benchmarks."
+  policy_options:
+    - "Under development in the Judiciary Policy Briefs pipeline."
+  recommendations: "Pending empirical verification."
+  sources: "Badilum, Badilag, BPHN Legal Aid Reports (2020–2025 scope)"
+  external_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs"
+  repository_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs"
+  dataset_url: ""
+  keywords: ["Access to Justice", "Legal Aid", "Posbakum", "Prodeo"]
+
+- id: "PB-JUD-2026-003"
+  title: "Judicial Resources and Institutional Capacity"
+  subtitle: "Analyzing Judicial Staffing, Budget Allocation, and Caseload Density"
+  publication_date: "Planned (2026)"
+  status: "PLANNED"
+  verification_status: "NOT_STARTED"
+  executive_summary: >-
+    Planned policy brief analyzing how judicial staffing and budget distributions align with regional
+    caseload pressures across Indonesian courts (2020–2025 scope).
+  policy_problem: "How do judicial staffing and budget distributions align with regional caseload pressures?"
+  evidence_methodology: "Planned cross-referencing of MA-RI Financial & HR Reports and LKjIP."
+  comparative_analysis: "Regional workload-to-capacity benchmarking."
+  policy_options:
+    - "Under development in the Judiciary Policy Briefs pipeline."
+  recommendations: "Pending empirical verification."
+  sources: "MA-RI Financial & HR Reports, LKjIP (2020–2025 scope)"
+  external_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs"
+  repository_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs"
+  dataset_url: ""
+  keywords: ["Judicial Resources", "Budget Allocation", "Caseload Density"]
+
+- id: "PB-JUD-2026-004"
+  title: "Court Efficiency, Timeliness, and Case Management"
+  subtitle: "Benchmarking On-Time Case Processing and Minutation Turnaround"
+  publication_date: "Planned (2026)"
+  status: "PLANNED"
+  verification_status: "NOT_STARTED"
+  executive_summary: >-
+    Planned policy brief investigating where delays occur between case registration, decision, and
+    judgment dispatch across court tiers (2018–2025 scope).
+  policy_problem: "Where do delays occur between case registration, decision, and judgment dispatch?"
+  evidence_methodology: "Planned analysis of Kepaniteraan MA-RI and SIPP aggregate timeliness logs."
+  comparative_analysis: "Comparative case-management and minutation workflow benchmarks."
+  policy_options:
+    - "Under development in the Judiciary Policy Briefs pipeline."
+  recommendations: "Pending empirical verification."
+  sources: "Kepaniteraan MA-RI, SIPP Aggregate Timeliness Logs (2018–2025 scope)"
+  external_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs"
+  repository_url: "https://github.com/bsdkijc-dev/judiciary-policy-briefs"
+  dataset_url: ""
+  keywords: ["Court Efficiency", "Timeliness", "Case Management", "Minutation"]

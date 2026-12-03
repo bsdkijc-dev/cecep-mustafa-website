@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<article class="container page-wrap">
+  <header class="page-header">
+    {% if page.category or page.talk_type or page.status %}
+      <p class="eyebrow">{{ page.category | default: page.talk_type | default: page.status }}</p>
+    {% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}
+      <p class="lead">{{ page.subtitle }}</p>
+    {% endif %}
+  </header>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% if page.external_url and page.external_url != "" %}
+    <p class="action-row">
+      <a class="btn-outline" href="{{ page.external_url }}" target="_blank" rel="noopener noreferrer">View External Record ↗</a>
+    </p>
+  {% endif %}
+</article>

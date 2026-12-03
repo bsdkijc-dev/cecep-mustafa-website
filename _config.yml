@@ -1,0 +1,78 @@
+title: "Cecep Mustafa, Ph.D."
+subtitle: "Judicial Policy Analyst · Legal Researcher · Judicial Innovation"
+description: >-
+  Academic and professional portfolio of Dr. Cecep Mustafa, Ph.D. — Judicial Policy Analyst
+  at Pustrajak, BSDK Mahkamah Agung RI, advancing evidence-based judicial policy,
+  access to justice, and responsible legal AI.
+url: "https://bsdkijc-dev.github.io"
+baseurl: "/cecep-mustafa-website"
+# Custom domain option (enable only after DNS authorization):
+# url: "https://cecepmustafa.my.id"
+# baseurl: ""
+
+lang: en
+timezone: Asia/Jakarta
+
+author:
+  name: "Cecep Mustafa, Ph.D."
+  role: "Judicial Policy Analyst & Legal Researcher"
+  institution: "Pusat Strategi Kebijakan (Pustrajak), BSDK Mahkamah Agung Republik Indonesia"
+  location: "Jakarta, Indonesia"
+  orcid: "0000-0003-0037-497X"
+  scholar: "https://scholar.google.com/citations?user=XN1a3B8AAAAJ"
+  github: "https://github.com/bsdkijc-dev"
+  kaggle: "https://www.kaggle.com/judicialcollege"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+permalink: /:categories/:title/
+
+collections:
+  publications:
+    output: true
+    permalink: /publications/:name/
+  talks:
+    output: true
+    permalink: /talks/:name/
+  portfolio:
+    output: true
+    permalink: /judicial-innovation/:name/
+
+include:
+  - _pages
+  - robots.txt
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - publish_to_github.sh
+  - vendor
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: single
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: single
