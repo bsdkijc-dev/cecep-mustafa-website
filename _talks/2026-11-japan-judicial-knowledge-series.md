@@ -4,7 +4,7 @@ talk_type: "Knowledge-Sharing Audio & Transcript Series"
 date: 2026-11-26
 date_display: "2026 (12-Episode Series)"
 location: "Open Access / Online"
-organizer: "Indonesia Judicial Center (IJC) / bsdkijc-dev"
+organizer: "Indonesian Judicial College (IJC) / bsdkijc-dev"
 external_url: "https://bsdkijc-dev.github.io/japan-judicial-knowledge-audio-series/"
 repository_url: "https://github.com/bsdkijc-dev/japan-judicial-knowledge-audio-series"
 ---

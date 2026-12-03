@@ -1,5 +1,5 @@
 ---
-title: "Indonesia Judicial Center (IJC) & Judicial Knowledge Hub"
+title: "Indonesian Judicial College (IJC) & Judicial Knowledge Hub"
 order: 2
 status: "Operational (Public Knowledge Portal)"
 status_type: "operational"

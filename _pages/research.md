@@ -52,7 +52,7 @@ description: "Eight core research themes of Cecep Mustafa, Ph.D., spanning judic
 
     <section class="card">
       <h2>7. Legal Knowledge Management</h2>
-      <p>Structuring judicial education curricula, statutory taxonomies, and open-access MediaWiki/JSONL knowledge repositories through the Indonesia Judicial Center (IJC).</p>
+      <p>Structuring judicial education curricula, statutory taxonomies, and open-access MediaWiki/JSONL knowledge repositories through the Indonesian Judicial College (IJC).</p>
       <p class="card-meta">Related: Judicial Knowledge Hub (2,004 articles); <code>ijc-pipeline</code>.</p>
     </section>
 
