@@ -25,8 +25,8 @@ permalink: /
       </div>
     </div>
     <div class="hero-portrait">
-      <div class="portrait-placeholder" role="img" aria-label="Portrait placeholder for Cecep Mustafa">CM</div>
-      <p class="portrait-caption">Portrait placeholder.<br>Authorized photo pending.</p>
+      <img class="portrait-img" src="{{ '/assets/images/ijc-logo.png' | relative_url }}" alt="Indonesia Judicial Center (IJC) emblem — Cecep Mustafa">
+      <p class="portrait-caption">Indonesia Judicial Center (IJC)</p>
     </div>
   </section>
 

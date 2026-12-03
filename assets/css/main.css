@@ -404,3 +404,13 @@ th { background: var(--surface-subtle); font-weight: 600; color: var(--text); }
   body { background: #fff; color: #000; }
   .card, .pub-item, .hero { border-color: #ccc; }
 }
+
+.portrait-img {
+  width: 168px;
+  height: 168px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: #ffffff;
+  display: block;
+}
