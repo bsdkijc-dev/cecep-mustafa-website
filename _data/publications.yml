@@ -1,0 +1,902 @@
+- id: imcr-2026-013
+  repository: indonesia-master-court-registry-2026
+  title: 'Indonesia Master Court Registry 2026: A Canonical Relational Dataset of
+    906 Verified Courts Across Four Judicial Environments'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Data Paper
+  status: Draft Manuscript
+  venue: Scientific Data (Nature) / Data in Brief (Elsevier)
+  doi: null
+  abstract: 'This data paper examines Indonesian court identifiers, jurisdictions,
+    and institutional names vary across decrees, statistics, and web portals. Grounded
+    directly in the `indonesia-master-court-registry-2026` repository (104 files;
+    primary language: Python), we address the research question: How can 906 Indonesian
+    courts across General, Religious, Administrative, and Military jurisdictions be
+    canonically reconciled with 2026 PERKUSI data? The implemented artifact comprises
+    37 Python modules, 0 JavaScript/Apps Script files, 46 structured CSV datasets,
+    and 0 Jupyter notebooks. Technical verification in a clean sandbox environment
+    recorded: No automated pytest suite is present in the repository. We document
+    the implemented architecture, data provenance, verified outputs, and explicit
+    limitations (No automated pytest suite in repository; requires periodic updates
+    upon creation of new appellate or district courts.) without extrapolating unverified
+    empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13410482
+  keywords:
+  - cc-by-4
+  - court-registry
+  - indonesian-courts
+  - judicial-statistics
+  - open-data
+  - perkusi
+  readiness_score: 83
+- id: jkh-026
+  repository: judicial-knowledge-hub
+  title: 'Judicial Knowledge Hub: A Structured 2,004-Article Bilingual Corpus on Indonesian
+    Law, Judicial Education, and Court AI Governance'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Data Paper
+  status: Draft Manuscript
+  venue: Data in Brief (Elsevier) / Language Resources and Evaluation
+  doi: 10.5281/zenodo.24419995
+  abstract: 'This data paper examines Institutional judicial training knowledge is
+    fragmented across internal wikis and non-portable formats. Grounded directly in
+    the `judicial-knowledge-hub` repository (4029 files; primary language: Python),
+    we address the research question: How can a 2,004-article judicial knowledge wiki
+    be structured into dual Markdown/HTML and JSONL exports for downstream NLP and
+    education? The implemented artifact comprises 5 Python modules, 0 JavaScript/Apps
+    Script files, 0 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: No automated pytest suite is present
+    in the repository. We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Corpus reflects static snapshot as
+    of 2026-11; requires ongoing editorial curation for statutory amendments.) without
+    extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/judicial-knowledge-hub
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13530737
+  keywords:
+  - ai-governance
+  - cc-by-sa
+  - indonesian-law
+  - judicial-knowledge
+  - mediawiki-export
+  - open-knowledge
+  readiness_score: 82
+- id: jti-2024-011
+  repository: judicial-transparency-indonesia-2024
+  title: 'Reproducible Financial Data Extraction and Reconciliation for Judicial Institutional
+    Transparency: FY 2024'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Data Paper
+  status: Draft Manuscript
+  venue: Data in Brief (Elsevier) / Journal of Open Humanities Data
+  doi: 10.5281/zenodo.24420270
+  abstract: 'This data paper examines Annual judicial financial reports lack standardized
+    machine-readable schemas for multi-year institutional transparency audits. Grounded
+    directly in the `judicial-transparency-indonesia-2024` repository (37 files; primary
+    language: Shell), we address the research question: How can FY 2024 Mahkamah Agung
+    RI financial statements be structured and reconciled for reproducible year-on-year
+    comparison? The implemented artifact comprises 0 Python modules, 0 JavaScript/Apps
+    Script files, 20 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: No automated pytest suite is present
+    in the repository. We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (No automated Python pytest suite;
+    cross-year schema alignment depends on source report consistency.) without extrapolating
+    unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2024
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13383255
+  keywords:
+  - audit-dataset
+  - cc-by-4
+  - financial-reconciliation
+  - judicial-transparency
+  - mahkamah-agung
+  - open-data
+  readiness_score: 81
+- id: jti-2025-010
+  repository: judicial-transparency-indonesia-2025
+  title: 'An Auditable Open Dataset for Financial Transparency Analysis of the Supreme
+    Court of Indonesia: FY 2025'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Data Paper
+  status: Draft Manuscript
+  venue: Scientific Data (Nature) / Data in Brief (Elsevier)
+  doi: 10.5281/zenodo.24420276
+  abstract: 'This data paper examines Audited Indonesian Supreme Court financial statements
+    are published as static PDFs, hindering programmatic fiscal analysis. Grounded
+    directly in the `judicial-transparency-indonesia-2025` repository (37 files; primary
+    language: Shell), we address the research question: How can FY 2025 audited financial
+    statements of Mahkamah Agung RI be extracted into reconciled, zero-imputation
+    open datasets? The implemented artifact comprises 0 Python modules, 0 JavaScript/Apps
+    Script files, 20 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: No automated pytest suite is present
+    in the repository. We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Relies on shell-based workflow without
+    an automated Python pytest validation suite in the repo.) without extrapolating
+    unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2025
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13382383
+  keywords:
+  - audit-dataset
+  - cc-by-4
+  - financial-reconciliation
+  - judicial-transparency
+  - mahkamah-agung
+  - open-data
+  readiness_score: 81
+- id: jdcl-025
+  repository: jdcl
+  title: 'JDCL: A Reproducible, Zero-Cost Benchmark and Fairness Evaluation Lab for
+    the Justice for the Last Mile Challenge 2027'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Software Paper
+  status: Manuscript in Preparation
+  venue: Journal of Open Source Software (JOSS) / ACM JCSS
+  doi: null
+  abstract: 'This software paper examines Legal AI benchmarks often require costly
+    cloud GPUs and lack built-in fairness checks for underserved populations. Grounded
+    directly in the `jdcl` repository (111 files; primary language: Python), we address
+    the research question: How can a deterministic, zero-cost Python competition lab
+    evaluate accuracy and fairness across Challenges 01-03? The implemented artifact
+    comprises 45 Python modules, 0 JavaScript/Apps Script files, 6 structured CSV
+    datasets, and 9 Jupyter notebooks. Technical verification in a clean sandbox environment
+    recorded: ============================== 17 passed in 0.69s ==============================
+    We document the implemented architecture, data provenance, verified outputs, and
+    explicit limitations (Missing LICENSE file on GitHub; benchmarks use deterministic
+    synthetic datasets rather than live court records.) without extrapolating unverified
+    empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/jdcl
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13626072
+  keywords:
+  - access-to-justice
+  - benchmark
+  - fairness
+  - github-actions
+  - open-source-competition
+  - python
+  readiness_score: 80
+- id: jti-2023-012
+  repository: judicial-transparency-indonesia-2023
+  title: 'Auditable Financial Reconciliation Dataset for the Supreme Court of Indonesia:
+    FY 2023'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Data Paper
+  status: Draft Manuscript
+  venue: Data in Brief (Elsevier) / Scientific Data (Nature)
+  doi: 10.5281/zenodo.24420001
+  abstract: 'This data paper examines Historical judicial budget and realization data
+    for FY 2023 are inaccessible for automated econometric and governance research.
+    Grounded directly in the `judicial-transparency-indonesia-2023` repository (40
+    files; primary language: Python), we address the research question: How can FY
+    2023 Supreme Court financial reports be decomposed into six analytical tables
+    with full provenance? The implemented artifact comprises 1 Python modules, 0 JavaScript/Apps
+    Script files, 20 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: No automated pytest suite is present
+    in the repository. We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Single-year baseline; no automated
+    pytest suite included.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2023
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13384135
+  keywords:
+  - audit-dataset
+  - cc-by-4
+  - financial-reconciliation
+  - judicial-transparency
+  - mahkamah-agung
+  - open-data
+  readiness_score: 80
+- id: ijc-global-008
+  repository: ijc-global-ai-justice-universe
+  title: 'Mapping the Global AI and Justice Innovation Landscape: A Multi-Phase Benchmark
+    and Taxonomic Corpus'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Computational Legal Research Paper
+  status: Manuscript in Preparation
+  venue: Artificial Intelligence and Law (Springer) / Data & Policy (Cambridge)
+  doi: null
+  abstract: 'This computational legal research paper examines Global judicial AI initiatives
+    are dispersed across jurisdictions without a unified, machine-readable taxonomic
+    benchmark. Grounded directly in the `ijc-global-ai-justice-universe` repository
+    (245 files; primary language: Python), we address the research question: How can
+    global AI and justice initiatives be systematically catalogued, normalized, and
+    benchmarked across Phases 1-3? The implemented artifact comprises 38 Python modules,
+    0 JavaScript/Apps Script files, 47 structured CSV datasets, and 10 Jupyter notebooks.
+    Technical verification in a clean sandbox environment recorded: 1 failed, 20 passed
+    in 8.76s We document the implemented architecture, data provenance, verified outputs,
+    and explicit limitations (1 of 21 pytest tests failed in sandbox execution (requires
+    inspection/fix before submission).) without extrapolating unverified empirical
+    claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/ijc-global-ai-justice-universe
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13686570
+  keywords:
+  - Computational Legal Research Paper
+  - Indonesian Judiciary
+  - Judicial Open Data
+  readiness_score: 79
+- id: jnpdi-016
+  repository: indonesia-judiciary-national-prosperity
+  title: 'Judiciary and National Prosperity Data Initiative (JNPDI): A 50-Indicator
+    Governance Dataset with Twelve-Point Automated Validation'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Data Paper
+  status: Manuscript in Preparation
+  venue: Data in Brief (Elsevier) / Law and Development Review
+  doi: null
+  abstract: 'This data paper examines Empirical links between judicial performance
+    and national economic prosperity are hindered by unvalidated, fragmented indicators.
+    Grounded directly in the `indonesia-judiciary-national-prosperity` repository
+    (59 files; primary language: Python), we address the research question: How can
+    50 judiciary-prosperity indicators be governed and validated via a twelve-point
+    automated quality gate? The implemented artifact comprises 3 Python modules, 1
+    JavaScript/Apps Script files, 18 structured CSV datasets, and 5 Jupyter notebooks.
+    Technical verification in a clean sandbox environment recorded: 9 passed in 0.03s
+    We document the implemented architecture, data provenance, verified outputs, and
+    explicit limitations (Observational indicator framework; causal econometric inference
+    requires longitudinal panel expansion.) without extrapolating unverified empirical
+    claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity
+  dataset_url: https://doi.org/10.34740/kaggle/dsv/22656573
+  keywords:
+  - data-governance
+  - economic-justice
+  - github-pages
+  - indicators
+  - indonesia
+  - judicial-performance
+  readiness_score: 79
+- id: jpais-001
+  repository: JPAIS
+  title: 'JPAIS: A Neuro-Symbolic Architecture for Auditable Judicial Policy Analysis
+    Using Structured Retrieval-Augmented Generation'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Software Paper
+  status: Manuscript in Preparation
+  venue: Journal of Open Source Software (JOSS) / Artificial Intelligence and Law
+    (Springer)
+  doi: 10.5281/zenodo.24420147
+  abstract: 'This software paper examines Generative LLMs frequently hallucinate statutory
+    citations and lack auditability in judicial policy analysis. Grounded directly
+    in the `JPAIS` repository (287 files; primary language: Python), we address the
+    research question: How can Neo4j statutory knowledge graphs, Qdrant vector search,
+    and local Ollama inference be integrated into an auditable RAG architecture for
+    judicial policy analysis? The implemented artifact comprises 80 Python modules,
+    0 JavaScript/Apps Script files, 76 structured CSV datasets, and 3 Jupyter notebooks.
+    Technical verification in a clean sandbox environment recorded: 5 errors in 1.31s
+    We document the implemented architecture, data provenance, verified outputs, and
+    explicit limitations (5 pytest collection errors in sandbox due to optional external
+    service/package dependencies; requires live Neo4j/Qdrant/Ollama instances for
+    end-to-end inference benchmarks.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/JPAIS
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13052358
+  keywords:
+  - docker
+  - fastapi
+  - judicial-analytics
+  - legal-ai
+  - neo4j
+  - neuro-symbolic-ai
+  readiness_score: 78
+- id: dsppo-023
+  repository: digital-public-sentiment-participation-observatory
+  title: 'Linking Public Sentiment, Stakeholder Participation, and Ex-Post Regulatory
+    Impact Assessment in Indonesian Judicial Policy: DSPPO v1.1'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Empirical Research Paper
+  status: Manuscript in Preparation
+  venue: Government Information Quarterly / Policy & Internet
+  doi: null
+  abstract: 'This empirical research paper examines Judicial policy evaluations rarely
+    integrate structured public sentiment and stakeholder participation signals. Grounded
+    directly in the `digital-public-sentiment-participation-observatory` repository
+    (115 files; primary language: Python), we address the research question: How can
+    public sentiment and stakeholder participation metrics be systematically integrated
+    into ex-post judicial Regulatory Impact Assessment? The implemented artifact comprises
+    14 Python modules, 0 JavaScript/Apps Script files, 47 structured CSV datasets,
+    and 6 Jupyter notebooks. Technical verification in a clean sandbox environment
+    recorded: 3 passed in 0.02s We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Phase-0/v1.1 pilot scope; external
+    social/public data representativeness constraints apply.) without extrapolating
+    unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13629285
+  keywords:
+  - duckdb
+  - indonesia
+  - judicial-policy
+  - open-governance
+  - public-participation
+  - python
+  readiness_score: 78
+- id: jud-briefs-009
+  repository: judiciary-policy-briefs
+  title: 'From Court Statistics to Evidence-Based Justice Policy: Reproducible Policy
+    Briefs and Verified Caseload Datasets for Indonesia'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Empirical Research Paper
+  status: Manuscript in Preparation
+  venue: Indonesian Journal of Law and Economics Review / Policy & Internet
+  doi: null
+  abstract: 'This empirical research paper examines Judicial policy briefs often rely
+    on opaque, non-reproducible caseload statistics detached from underlying raw datasets.
+    Grounded directly in the `judiciary-policy-briefs` repository (121 files; primary
+    language: Python), we address the research question: How can Indonesian court
+    caseload statistics be transformed into auditable, reproducible policy briefs
+    (PB-JUD-2026-001)? The implemented artifact comprises 6 Python modules, 0 JavaScript/Apps
+    Script files, 23 structured CSV datasets, and 5 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: No automated pytest suite is present
+    in the repository. We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Missing LICENSE and automated pytest
+    suite; requires explicit license selection before journal submission.) without
+    extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/judiciary-policy-briefs
+  dataset_url: null
+  keywords:
+  - Empirical Research Paper
+  - Indonesian Judiciary
+  - Judicial Open Data
+  readiness_score: 77
+- id: jfuo-018
+  repository: justice-for-umkm-observatory
+  title: 'Access to Justice and Micro-Small Enterprise Resilience Under PP 7/2021:
+    Empirical Pipeline of the Justice for UMKM Observatory'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Empirical Research Paper
+  status: Manuscript in Preparation
+  venue: Small Business Economics / Indonesian Journal of Law and Economics Review
+  doi: null
+  abstract: 'This empirical research paper examines Micro, small, and medium enterprises
+    (UMKM) face structural legal and dispute-resolution barriers affecting enterprise
+    survival. Grounded directly in the `justice-for-umkm-observatory` repository (100
+    files; primary language: Python), we address the research question: How do legal
+    and institutional access-to-justice mechanisms relate to UMKM resilience and growth
+    under Indonesian Government Regulation PP 7/2021? The implemented artifact comprises
+    16 Python modules, 0 JavaScript/Apps Script files, 15 structured CSV datasets,
+    and 12 Jupyter notebooks. Technical verification in a clean sandbox environment
+    recorded: 9 passed in 1.84s We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Relies on macro/regional proxy indicators
+    rather than firm-level longitudinal court docket linkage.) without extrapolating
+    unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/justice-for-umkm-observatory
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13596972
+  keywords:
+  - access-to-justice
+  - economic-justice
+  - empirical-legal-studies
+  - indonesian-law
+  - jupyter-notebook
+  - msme
+  readiness_score: 77
+- id: iojo-014
+  repository: indonesia-open-justice-observatory
+  title: 'Indonesia Open Justice Observatory (IOJO): A Zero-Imputation Empirical Pipeline
+    for Judicial Transparency Indicators'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Methods Paper
+  status: Manuscript in Preparation
+  venue: MethodsX (Elsevier) / Data & Policy (Cambridge)
+  doi: null
+  abstract: 'This methods paper examines Judicial transparency indices often mask
+    missing institutional disclosures through silent imputation or zero-filling. Grounded
+    directly in the `indonesia-open-justice-observatory` repository (99 files; primary
+    language: Python), we address the research question: How can a zero-imputation
+    data pipeline transform public Indonesian judicial records into auditable transparency
+    indicators? The implemented artifact comprises 20 Python modules, 0 JavaScript/Apps
+    Script files, 18 structured CSV datasets, and 10 Jupyter notebooks. Technical
+    verification in a clean sandbox environment recorded: 5 passed, 1 warning in 0.45s
+    We document the implemented architecture, data provenance, verified outputs, and
+    explicit limitations (License flagged as NOASSERTION on GitHub; Landmark Decisions
+    coverage is at pilot stage.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/indonesia-open-justice-observatory
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13596524
+  keywords:
+  - data-quality
+  - duckdb
+  - indonesia
+  - judicial-transparency
+  - open-justice
+  - python
+  readiness_score: 76
+- id: jpais-ijc-jt-003
+  repository: jpais-ijc-judicial-transparency
+  title: 'JPAIS-IJC Judicial Transparency (Module 09): Automated Ingestion, SQLite
+    Persistence, and Validation for Court Open Data'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Software Paper
+  status: Manuscript in Preparation
+  venue: SoftwareX (Elsevier) / Government Information Quarterly
+  doi: null
+  abstract: 'This software paper examines Court transparency disclosures are often
+    fragmented and lack automated schema validation and reproducible persistence.
+    Grounded directly in the `jpais-ijc-judicial-transparency` repository (93 files;
+    primary language: Python), we address the research question: How can Module 09
+    of JPAIS-IJC ensure reproducible ingestion, SQL-backed storage, and automated
+    validation of judicial transparency records? The implemented artifact comprises
+    38 Python modules, 0 JavaScript/Apps Script files, 0 structured CSV datasets,
+    and 0 Jupyter notebooks. Technical verification in a clean sandbox environment
+    recorded: 54 passed in 0.60s We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Missing CITATION.cff and LICENSE;
+    currently scoped to MVP validation without live production court API feeds.) without
+    extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/jpais-ijc-judicial-transparency
+  dataset_url: null
+  keywords:
+  - Software Paper
+  - Indonesian Judiciary
+  - Judicial Open Data
+  readiness_score: 76
+- id: pfao-024
+  repository: people-first-ai-observatory
+  title: 'PEOPLE FIRST AI: Sub-Provincial Food Poverty and District Minimum Wage (UMK)
+    Economic Justice Observatory Across 514 Indonesian Regions'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Empirical Research Paper
+  status: Manuscript in Preparation
+  venue: World Development / Bulletin of Indonesian Economic Studies
+  doi: null
+  abstract: 'This empirical research paper examines National poverty and wage statistics
+    obscure sub-provincial disparities across Indonesia''s 514 districts/municipalities.
+    Grounded directly in the `people-first-ai-observatory` repository (35 files; primary
+    language: HTML), we address the research question: What sub-provincial disparities
+    emerge when 514 Kabupaten/Kota food poverty and 2026 district minimum wage (UMK)
+    datasets are integrated? The implemented artifact comprises 2 Python modules,
+    0 JavaScript/Apps Script files, 16 structured CSV datasets, and 0 Jupyter notebooks.
+    Technical verification in a clean sandbox environment recorded: 5 passed in 0.01s
+    We document the implemented architecture, data provenance, verified outputs, and
+    explicit limitations (Missing CITATION.cff and formal OSI license (NOASSERTION);
+    relies on official regional statistical releases.) without extrapolating unverified
+    empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/people-first-ai-observatory
+  dataset_url: null
+  keywords:
+  - Empirical Research Paper
+  - Indonesian Judiciary
+  - Judicial Open Data
+  readiness_score: 76
+- id: ma-ojpp-021
+  repository: ma-open-justice-public-prosperity
+  title: An Interoperable Provenance and Metadata Integration Framework for Indonesian
+    Access-to-Justice Observatories
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Methods Paper
+  status: Manuscript in Preparation
+  venue: Data & Policy (Cambridge) / MethodsX (Elsevier)
+  doi: null
+  abstract: 'This methods paper examines Independent access-to-justice observatories
+    risk schema fragmentation and duplicated provenance tracking. Grounded directly
+    in the `ma-open-justice-public-prosperity` repository (79 files; primary language:
+    Jupyter Notebook), we address the research question: How can shared metadata schemas
+    (D01-D16) and provenance registries unify six independent access-to-justice observatories?
+    The implemented artifact comprises 2 Python modules, 0 JavaScript/Apps Script
+    files, 11 structured CSV datasets, and 8 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: 9 passed in 0.28s We document the implemented
+    architecture, data provenance, verified outputs, and explicit limitations (License
+    recorded as NOASSERTION; integration relies on upstream observatory data stability.)
+    without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13599933
+  keywords:
+  - access-to-justice
+  - data-interoperability
+  - duckdb
+  - judicial-research
+  - jupyter-notebook
+  - metadata-standards
+  readiness_score: 75
+- id: plko-022
+  repository: peoples-legal-knowledge-observatory
+  title: 'People''s Legal Knowledge Observatory (PLKO): Transforming Verified Indonesian
+    Legal Sources Across Twelve Domains into Traceable Plain-Language Resources'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Computational Legal Research Paper
+  status: Manuscript in Preparation
+  venue: Artificial Intelligence and Law / Computer Law & Security Review
+  doi: null
+  abstract: 'This computational legal research paper examines Statutory and regulatory
+    texts in Indonesia are technically dense, limiting public legal literacy. Grounded
+    directly in the `peoples-legal-knowledge-observatory` repository (122 files; primary
+    language: Python), we address the research question: How can verified Indonesian
+    legal sources across 12 domains be transformed into source-traceable plain-language
+    legal literacy resources? The implemented artifact comprises 4 Python modules,
+    1 JavaScript/Apps Script files, 2 structured CSV datasets, and 8 Jupyter notebooks.
+    Technical verification in a clean sandbox environment recorded: 6 passed in 0.22s
+    We document the implemented architecture, data provenance, verified outputs, and
+    explicit limitations (Version 0.1.0; plain-language readability requires human
+    legal-literacy user testing.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13599037
+  keywords:
+  - access-to-justice
+  - indonesian-law
+  - json-schema
+  - legal-literacy
+  - open-knowledge
+  - plain-language
+  readiness_score: 74
+- id: jpais-ijc-002
+  repository: jpais-ijc
+  title: 'JPAIS-IJC: A Modular Micro-Agent Architecture for Indonesian Judicial Case
+    Classification, Legal Knowledge Graphs, and AI Evaluation'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Software Paper
+  status: Manuscript in Preparation
+  venue: SoftwareX (Elsevier) / Journal of Open Source Software (JOSS)
+  doi: null
+  abstract: 'This software paper examines Monolithic legal AI pipelines are difficult
+    to audit, evaluate, and maintain across heterogeneous judicial tasks. Grounded
+    directly in the `jpais-ijc` repository (564 files; primary language: Python),
+    we address the research question: How can judicial AI capabilities be decomposed
+    into independent, testable micro-agents (Modules 05-10) with shared evaluation
+    harnesses? The implemented artifact comprises 211 Python modules, 0 JavaScript/Apps
+    Script files, 0 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: 14 errors in 0.32s We document the implemented
+    architecture, data provenance, verified outputs, and explicit limitations (Missing
+    CITATION.cff and LICENSE file; 14 pytest collection errors in sandbox without
+    module-specific virtual environments.) without extrapolating unverified empirical
+    claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/jpais-ijc
+  dataset_url: null
+  keywords:
+  - Software Paper
+  - Indonesian Judiciary
+  - Judicial Open Data
+  readiness_score: 72
+- id: jjkas-027
+  repository: japan-judicial-knowledge-audio-series
+  title: 'Comparative Judicial Reform Through Structured Audio-Text Datasets: The
+    Twelve-Episode Japan Judicial Knowledge Series'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Data Paper
+  status: Manuscript in Preparation
+  venue: Journal of Open Humanities Data / Comparative Law and Society
+  doi: 10.5281/zenodo.24419950
+  abstract: 'This data paper examines Comparative insights from Japanese civil mediation,
+    court IT, and judicial AI governance are rarely packaged for Indonesian judicial
+    training. Grounded directly in the `japan-judicial-knowledge-audio-series` repository
+    (39 files; primary language: HTML), we address the research question: How can
+    a twelve-episode comparative audio and transcript series on Japanese judicial
+    reform be structured for open reuse? The implemented artifact comprises 0 Python
+    modules, 0 JavaScript/Apps Script files, 1 structured CSV datasets, and 0 Jupyter
+    notebooks. Technical verification in a clean sandbox environment recorded: No
+    automated pytest suite is present in the repository. We document the implemented
+    architecture, data provenance, verified outputs, and explicit limitations (License
+    recorded as NOASSERTION; primary focus is curated comparative synthesis rather
+    than primary Japanese court microdata.) without extrapolating unverified empirical
+    claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/japan-judicial-knowledge-audio-series
+  dataset_url: https://doi.org/10.34740/kaggle/dsv/22556315
+  keywords:
+  - comparative-law
+  - court-mediation
+  - indonesian-judiciary
+  - japan-judiciary
+  - judicial-reform
+  - legal-aid
+  readiness_score: 71
+- id: ijc-pipeline-006
+  repository: ijc-pipeline
+  title: An Automated Four-Mode Knowledge Engineering Pipeline for Judicial Education,
+    Open Data, and Semantic Graphs
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Methods Paper
+  status: Manuscript in Preparation
+  venue: MethodsX (Elsevier) / Semantic Web Journal
+  doi: null
+  abstract: 'This methods paper examines Judicial education materials in spreadsheets
+    remain siloed from open data repositories, wikis, LMS platforms, and knowledge
+    graphs. Grounded directly in the `ijc-pipeline` repository (17 files; primary
+    language: Python), we address the research question: How can a four-mode Python
+    ETL pipeline transform structured judicial workbooks into synchronized multi-target
+    knowledge artifacts with hash integrity? The implemented artifact comprises 7
+    Python modules, 0 JavaScript/Apps Script files, 0 structured CSV datasets, and
+    0 Jupyter notebooks. Technical verification in a clean sandbox environment recorded:
+    No automated pytest suite is present in the repository. We document the implemented
+    architecture, data provenance, verified outputs, and explicit limitations (No
+    automated pytest suite included in repository; relies on external Neo4j/Qdrant/MediaWiki
+    instances for downstream target verification.) without extrapolating unverified
+    empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/ijc-pipeline
+  dataset_url: https://doi.org/10.34740/kaggle/ds/12475591
+  keywords:
+  - etl-pipeline
+  - judicial-education
+  - kaggle
+  - knowledge-graph
+  - mediawiki
+  - moodle
+  readiness_score: 70
+- id: jrco-019
+  repository: justice-for-rural-communities-observatory
+  title: 'Modeling Geographic, Economic, and Institutional Barriers to Justice in
+    Rural Indonesia: The JRC Observatory Framework'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Methods Paper
+  status: Manuscript in Preparation
+  venue: Journal of Rural Studies / Windsor Yearbook of Access to Justice
+  doi: null
+  abstract: 'This methods paper examines Rural households, farmers, and fishers face
+    compounded geographic, financial, and digital barriers to formal courts. Grounded
+    directly in the `justice-for-rural-communities-observatory` repository (96 files;
+    primary language: Python), we address the research question: How can geographic,
+    economic, digital, and institutional justice barriers for rural communities be
+    systematically modeled and tested? The implemented artifact comprises 9 Python
+    modules, 0 JavaScript/Apps Script files, 1 structured CSV datasets, and 4 Jupyter
+    notebooks. Technical verification in a clean sandbox environment recorded: 6 passed
+    in 0.15s We document the implemented architecture, data provenance, verified outputs,
+    and explicit limitations (Version 0.1.0 early-stage observatory; license recorded
+    as NOASSERTION.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/justice-for-rural-communities-observatory
+  dataset_url: https://doi.org/10.34740/kaggle/dsv/22662368
+  keywords:
+  - access-to-justice
+  - agrarian-law
+  - indonesia
+  - json-schema
+  - python
+  - research
+  readiness_score: 69
+- id: ijrio-015
+  repository: indonesia-judicial-regulatory-impact-observatory
+  title: 'Ex-Post Regulatory Impact Assessment of Supreme Court Regulations (PERMA)
+    in Indonesia: The IJRIO Analytical Framework'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Computational Legal Research Paper
+  status: Manuscript in Preparation
+  venue: European Journal of Risk Regulation / Indonesia Law Review
+  doi: null
+  abstract: 'This computational legal research paper examines Supreme Court Regulations
+    (PERMA) shape judicial procedure nationwide, yet systematic ex-post Regulatory
+    Impact Assessment (RIA) is rare. Grounded directly in the `indonesia-judicial-regulatory-impact-observatory`
+    repository (71 files; primary language: Python), we address the research question:
+    How can ex-post Regulatory Impact Assessment methodologies be operationalized
+    for Indonesian Supreme Court Regulations (PERMA)? The implemented artifact comprises
+    4 Python modules, 0 JavaScript/Apps Script files, 27 structured CSV datasets,
+    and 3 Jupyter notebooks. Technical verification in a clean sandbox environment
+    recorded: No automated pytest suite is present in the repository. We document
+    the implemented architecture, data provenance, verified outputs, and explicit
+    limitations (Stage-0 baseline without automated pytest suite; license recorded
+    as NOASSERTION.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/indonesia-judicial-regulatory-impact-observatory
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13621600
+  keywords:
+  - cc-by-4
+  - indonesia
+  - judicial-regulation
+  - open-research
+  - perma
+  - policy-evaluation
+  readiness_score: 68
+- id: iljo-017
+  repository: indonesia-labour-justice-observatory
+  title: 'Indonesia Labour Justice Observatory (ILJO): Reproducible Analytical Pipeline
+    and Synthetic Pilot Benchmark for Industrial Relations Court Research'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Methods Paper
+  status: Manuscript in Preparation
+  venue: MethodsX (Elsevier) / Asian Journal of Law and Society
+  doi: null
+  abstract: 'This methods paper examines Empirical research on Indonesian Industrial
+    Relations Court (PHI) decisions faces automated scraping blocks (HTTP 403 WAF).
+    Grounded directly in the `indonesia-labour-justice-observatory` repository (58
+    files; primary language: Python), we address the research question: How can an
+    analytical pipeline for Industrial Relations Court (PHI) access-to-justice metrics
+    be developed and validated under source access constraints? The implemented artifact
+    comprises 17 Python modules, 0 JavaScript/Apps Script files, 3 structured CSV
+    datasets, and 6 Jupyter notebooks. Technical verification in a clean sandbox environment
+    recorded: 5 passed in 1.01s We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Currently operates on synthetic pilot
+    data only due to HTTP 403 WAF on putusan3.mahkamahagung.go.id; no real PHI empirical
+    findings yet.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory
+  dataset_url: https://doi.org/10.34740/kaggle/ds/13594780
+  keywords:
+  - access-to-justice
+  - data-validation
+  - empirical-legal-studies
+  - indonesia
+  - industrial-relations
+  - jupyter-notebook
+  readiness_score: 66
+- id: jpais-auto-005
+  repository: jpais-automation-suite
+  title: Automating Judicial Knowledge Workflows Through Google Apps Script and AI-Assisted
+    Package Generation
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Software Paper
+  status: Manuscript in Preparation
+  venue: Journal of Open Source Software (JOSS) / Information Processing & Management
+  doi: 10.5281/zenodo.24419989
+  abstract: 'This software paper examines Judicial researchers and policy analysts
+    spend excessive manual effort formatting, packaging, and syncing knowledge across
+    Google Workspace. Grounded directly in the `jpais-automation-suite` repository
+    (28 files; primary language: JavaScript), we address the research question: How
+    can Google Apps Script (.gs) automation standardize judicial document processing
+    and knowledge package generation? The implemented artifact comprises 0 Python
+    modules, 15 JavaScript/Apps Script files, 0 structured CSV datasets, and 0 Jupyter
+    notebooks. Technical verification in a clean sandbox environment recorded: No
+    automated pytest suite is present in the repository. We document the implemented
+    architecture, data provenance, verified outputs, and explicit limitations (No
+    automated offline unit test suite for .gs files in sandbox; GitHub Pages endpoint
+    requires cleanup; requires live Google Workspace runtime.) without extrapolating
+    unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/jpais-automation-suite
+  dataset_url: null
+  keywords:
+  - clasp
+  - document-workflow
+  - google-apps-script
+  - javascript
+  - jpais
+  - knowledge-management
+  readiness_score: 65
+- id: jpais-opai-007
+  repository: jpais-opai
+  title: 'JPAIS-OPAI: Governance Charters, Agent Role Specifications, and Validation
+    Scaffolding for Multi-Agent Legal AI Research'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Technical Report / Research Note
+  status: Research Concept
+  venue: Zenodo Technical Report / SocArXiv
+  doi: 10.5281/zenodo.24419997
+  abstract: 'This technical report / research note examines Multi-agent AI research
+    organizations risk role drift, unverified outputs, and inconsistent governance
+    across projects. Grounded directly in the `jpais-opai` repository (46 files; primary
+    language: Python), we address the research question: How can explicit governance
+    charters, agent role definitions, and validation scripts structure multi-agent
+    judicial AI research? The implemented artifact comprises 2 Python modules, 0 JavaScript/Apps
+    Script files, 1 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: 2 passed in 0.01s We document the implemented
+    architecture, data provenance, verified outputs, and explicit limitations (Primarily
+    a governance/scaffolding repository rather than an empirical study or full software
+    system.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/jpais-opai
+  dataset_url: null
+  keywords:
+  - ai-governance
+  - claude-code
+  - github-actions
+  - knowledge-management
+  - legal-ai
+  - multi-agent-systems
+  readiness_score: 52
+- id: legal-ai-platform-004
+  repository: legal-ai-platform
+  title: An Open and Containerized Deployment Blueprint for Legal AI Services with
+    Redis State Management
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Technical Report / Research Note
+  status: Research Concept
+  venue: arXiv cs.SE / Zenodo Technical Report
+  doi: 10.5281/zenodo.24420017
+  abstract: 'This technical report / research note examines Deploying legal AI APIs
+    requires reproducible container orchestration and isolated state/secret management.
+    Grounded directly in the `legal-ai-platform` repository (30 files; primary language:
+    Configuration/Documentation), we address the research question: What containerized
+    service topology and state management configuration supports reproducible deployment
+    of legal AI APIs? The implemented artifact comprises 0 Python modules, 0 JavaScript/Apps
+    Script files, 4 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+    in a clean sandbox environment recorded: No automated pytest suite is present
+    in the repository. We document the implemented architecture, data provenance,
+    verified outputs, and explicit limitations (Contains deployment configuration
+    and logs but 0 application source files; insufficient standalone empirical evaluation
+    for a full journal paper.) without extrapolating unverified empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/legal-ai-platform
+  dataset_url: null
+  keywords:
+  - api-backend
+  - deployment
+  - docker
+  - docker-compose
+  - legal-ai
+  - redis
+  readiness_score: 48
+- id: jflm-020
+  repository: justice-for-the-last-mile
+  title: 'Justice for the Last Mile (P06): Preliminary Intervention-Design Schema
+    and Prototype Specification for Underserved Communities'
+  authors:
+  - Cecep Mustafa
+  year: 2026
+  type: Technical Report / Research Note
+  status: Research Concept
+  venue: Zenodo Technical Report / SocArXiv Research Note
+  doi: null
+  abstract: 'This technical report / research note examines Remote, island, and low-income
+    communities remain excluded from standard digital court reforms. Grounded directly
+    in the `justice-for-the-last-mile` repository (16 files; primary language: Python),
+    we address the research question: What structured intervention-design metadata
+    schema can guide access-to-justice pilots for last-mile communities? The implemented
+    artifact comprises 1 Python modules, 0 JavaScript/Apps Script files, 0 structured
+    CSV datasets, and 0 Jupyter notebooks. Technical verification in a clean sandbox
+    environment recorded: 1 passed in 0.06s We document the implemented architecture,
+    data provenance, verified outputs, and explicit limitations (Contains only 16
+    files (1 Python file, 7 JSONs); insufficient empirical or software depth for a
+    full journal article—flagged as Technical Report.) without extrapolating unverified
+    empirical claims.'
+  paper_url: null
+  code_url: https://github.com/bsdkijc-dev/justice-for-the-last-mile
+  dataset_url: https://doi.org/10.34740/kaggle/dsv/22664938
+  keywords:
+  - access-to-justice
+  - indonesia
+  - intervention-design
+  - last-mile
+  - legal-empowerment
+  - python
+  readiness_score: 42
